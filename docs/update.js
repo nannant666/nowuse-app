@@ -14,11 +14,12 @@ window.__NOWUSE_CONFIG__({
     entries: [
         'https://chat2.nowuse-ai.com/list/',
         'https://chat1.nowuse-ai.com/list/',
-        'https://chat3.nowuse-ai.com/list/'
+        'https://chat3.nowuse-ai.com/list/',
+        'https://chat6.nowuse-ai.com/list/'
     ],
     download: {
         android: 'https://github.com/nannant666/nowuse-android/releases/download/android-v1.0.0/NowuseAI-v1.0.0.apk',
         windows: 'https://github.com/nannant666/nowuse-app/releases/download/v1.0.0/NowuseAI_1.0.0_x64-setup.exe'
     },
-    updatedAt: '2026-11-11T02:40:00+08:00'
+    updatedAt: '2026-11-30T17:45:00+08:00'
 });
